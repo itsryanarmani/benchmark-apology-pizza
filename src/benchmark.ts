@@ -71,12 +71,12 @@ export const benchmark = defineBenchmark<PizzaTask>({
     bad: () => [{ content: "I am sorry about that!" }],
   },
   provenance: [{
-    name: "Seeded pizza complaint generator", kind: "synthetic", url: "https://github.com/pooriaarab/benchmark-apology-pizza/blob/main/scripts/gen-tasks.mjs",
+    name: "Seeded pizza complaint generator", kind: "synthetic", url: "https://github.com/itsryanarmani/benchmark-apology-pizza/blob/main/scripts/gen-tasks.mjs",
     licence: "MIT", howToGet: "Run `node scripts/gen-tasks.mjs --seed 20261015 --split public` from the repository root.", retrievedAt: "2026-10-15T00:00:00.000Z",
     contaminationNotes: "The public split uses seed 20261015. Generate private hidden splits with an undisclosed seed after the 2026-10-15 cutoff.",
     refresh: "Review templates annually, select a new seed, regenerate, and review the JSONL diff.",
   }, {
-    name: "Apology Pizza support policy", kind: "human-written", url: "https://github.com/pooriaarab/benchmark-apology-pizza/blob/main/data/POLICY.md",
+    name: "Apology Pizza support policy", kind: "human-written", url: "https://github.com/itsryanarmani/benchmark-apology-pizza/blob/main/data/POLICY.md",
     licence: "MIT", howToGet: "Read `data/POLICY.md` in this repository.", retrievedAt: "2026-10-15T00:00:00.000Z",
     contaminationNotes: "Written for this benchmark and public from 2026-10-15; it does not reproduce a real shop policy.",
     refresh: "Review with every scenario-template change and update tasks and grading in the same pull request.",

@@ -3,7 +3,7 @@
 > Deterministic AI agent benchmark for pizza refunds, policy compliance, escalation, and customer communication.
 
 Package: https://www.npmjs.com/package/benchmark-apology-pizza
-Repository: https://github.com/pooriaarab/benchmark-apology-pizza
+Repository: https://github.com/itsryanarmani/benchmark-apology-pizza
 Docs: https://private-repo-337e.com/benchmarks/benchmark-apology-pizza
 
 ## What it measures

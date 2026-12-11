@@ -3,14 +3,14 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-apology-pizza"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
     orcid: https://orcid.org/0009-0005-9964-6841
 version: "0.2.0"
 date-released: 2026-10-16
 license: MIT
 doi: 10.5281/zenodo.23422367
-repository-code: https://github.com/pooriaarab/benchmark-apology-pizza
+repository-code: https://github.com/itsryanarmani/benchmark-apology-pizza
 url: "https://private-repo-337e.com/benchmarks/benchmark-apology-pizza"
 abstract: "Deterministic AI agent benchmark for pizza refunds, policy compliance, escalation, tool use, CLI, API, and MCP."
 keywords:
@@ -23,8 +23,8 @@ preferred-citation:
   type: article
   title: "Apology Pizza: Measuring Bounded Remedies in Customer Support"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: "https://orcid.org/0009-0005-9964-6841"
   doi: 10.5281/zenodo.23752384
   url: "https://doi.org/10.5281/zenodo.23752384"

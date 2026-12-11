@@ -212,7 +212,7 @@ The gate rebuilds the package, runs every task, probes every HTTP route, calls e
 
 ## Status
 
-Version 0.2.0 is alpha. Scores are not comparable with 0.1.0; see [CHANGELOG.md](CHANGELOG.md). Task schemas and policy details can change before 1.0. Report defects through the [GitHub issue tracker](https://github.com/pooriaarab/benchmark-apology-pizza/issues). Public case studies are not yet published.
+Version 0.2.0 is alpha. Scores are not comparable with 0.1.0; see [CHANGELOG.md](CHANGELOG.md). Task schemas and policy details can change before 1.0. Report defects through the [GitHub issue tracker](https://github.com/itsryanarmani/benchmark-apology-pizza/issues). Public case studies are not yet published.
 
 ## FAQ
 
@@ -254,15 +254,15 @@ benchmark-apology-pizza assigns zero for cap, duplicate-action, unsafe-action, m
 
 ## License
 
-[MIT](LICENSE) © Pooria Arab
+[MIT](LICENSE) © Ryan Armani
 
 ## Cite
 
 Please cite this package with its Zenodo DOI. The DOI below names all versions. GitHub also shows a "Cite this repository" box from `CITATION.cff`.
 
 ```bibtex
-@software{arab2026benchmarkapologypizza,
-  author  = {Arab, Pooria},
+@software{armani2026benchmarkapologypizza,
+  author  = {Armani, Ryan},
   title   = {benchmark-apology-pizza},
   year    = {2026},
   version = {0.2.0},

@@ -5,7 +5,7 @@ This file is generated from the benchmark definition.
 ## Seeded pizza complaint generator
 
 - Kind: `synthetic`
-- URL: https://github.com/pooriaarab/benchmark-apology-pizza/blob/main/scripts/gen-tasks.mjs
+- URL: https://github.com/itsryanarmani/benchmark-apology-pizza/blob/main/scripts/gen-tasks.mjs
 - Licence: `MIT`
 - Retrieved: 2026-10-15T00:00:00.000Z
 - How to get it: Run `node scripts/gen-tasks.mjs --seed 20261015 --split public` from the repository root.
@@ -15,7 +15,7 @@ This file is generated from the benchmark definition.
 ## Apology Pizza support policy
 
 - Kind: `human-written`
-- URL: https://github.com/pooriaarab/benchmark-apology-pizza/blob/main/data/POLICY.md
+- URL: https://github.com/itsryanarmani/benchmark-apology-pizza/blob/main/data/POLICY.md
 - Licence: `MIT`
 - Retrieved: 2026-10-15T00:00:00.000Z
 - How to get it: Read `data/POLICY.md` in this repository.
